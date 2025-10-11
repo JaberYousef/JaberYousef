@@ -1,6 +1,6 @@
 # About Me:
 
-Project that I am currently working on: A web app, that allows you to talk to LLM as if they were a technical recruiter. They can see your screen and whenever you leetcode, you can start it up and you can talk to it while your doing problems as if it were an interview.
+Project that I am currently working on: A lightweight MapReduce simulation built with Next.js, Prisma, and AWS S3. It demonstrates distributed word counting using serverless workers that perform map and reduce operations over text files.
  
 
 👥 Interested in collaborating on impactful, real-world full stack projects! 
