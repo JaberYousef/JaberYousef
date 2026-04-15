@@ -1,6 +1,6 @@
 # About Me:
 
-Project that I am currently working on: A lightweight MapReduce simulation built with Next.js, Prisma, and AWS S3. It demonstrates distributed word counting using serverless workers that perform map and reduce operations over text files.
+Project that I am currently working on: Clovent.xyz
  
 
 👥 Interested in collaborating on impactful, real-world full stack projects! 
